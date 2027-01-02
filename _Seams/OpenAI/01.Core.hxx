@@ -23,7 +23,7 @@ inline const CHA* Core(const CHA* args) {
   // the field caps) and pins the transport defaults.
   {
     TOpenAiClient c;
-    Setup(&c, "192.168.50.225", 4000, "secret-key", "my-model");
+    Setup(&c, "127.0.0.1", 4000, "secret-key", "my-model");
     _DCheck(c.port == 4000, "openai: port copied");
     _DCheck(c.host_len == 14 && c.host[0] == '1' && c.host[13] == '5',
             "openai: host copied with length");

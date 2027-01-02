@@ -5,12 +5,9 @@
 // POSIX sockets only (no C++ standard library), caller-owned fixed
 // buffers, CamelCase types, CTK::OpenAI namespace.
 //
-// Purpose: let any AStarship C++ (iGeek and tools) use the local
-// language-model fleet — point the client at the switchyard
-// (192.168.50.225:4000; lanes and models per ~/.hermes/profiles.yaml,
-// default Qwen4-35B_A3B) or at the astar-arc bridge
-// (192.168.50.200:5001, model SpikeLive), which serves the trained
-// checkpoint as it lands, same protocol.
+// Purpose: let any AStarship C++ (iGeek and tools) talk to an
+// OpenAI-compatible chat endpoint — the caller supplies the
+// host:port and model name at construction time.
 
 #pragma once
 #ifndef CRABS_OPENAI_H
