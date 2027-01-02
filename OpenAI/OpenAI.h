@@ -7,9 +7,9 @@
 //
 // Purpose: let any AStarship C++ (iGeek and tools) use the local
 // language-model fleet — point the client at the switchyard
-// (192.168.50.225:4000; lanes and models per ~/.hermes/profiles.yaml,
+// (127.0.0.1:4000; lanes and models per ~/.hermes/profiles.yaml,
 // default Qwen4-35B_A3B) or at the astar-arc bridge
-// (192.168.50.200:5001, model SpikeLive), which serves the trained
+// (127.0.0.1:5001, the model), which serves the trained
 // checkpoint as it lands, same protocol.
 
 #pragma once

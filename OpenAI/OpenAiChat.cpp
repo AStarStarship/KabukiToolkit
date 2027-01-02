@@ -2,7 +2,7 @@
 // OpenAiChat — command-line demo for the CrabsTK OpenAI client.
 //
 // Usage: OpenAiChat "prompt" [model] [host:port]
-// Defaults: model Nemotron3.5-Lightning, switchyard 192.168.50.225:4000.
+// Defaults: model (inactive), switchyard 127.0.0.1:4000.
 // The API key comes from the OPENAI_API_KEY environment variable.
 //
 // Build (from CrabsTK/):
@@ -19,11 +19,11 @@ using namespace CTK::OpenAI;
 
 int main(int argc, char** argv) {
   const CHA* prompt = (argc > 1) ? argv[1] : "Say hello in one line.";
-  const CHA* model = (argc > 2) ? argv[2] : "Nemotron3.5-Lightning";
+  const CHA* model = (argc > 2) ? argv[2] : "none";
   CHA host[128];
   ISC port = 4000;
   // Parse host:port.
-  const CHA* host_port = (argc > 3) ? argv[3] : "192.168.50.225:4000";
+  const CHA* host_port = (argc > 3) ? argv[3] : "127.0.0.1:4000";
   ISC i = 0;
   while (host_port[i] && host_port[i] != ':' && i < 127) {
     host[i] = host_port[i];

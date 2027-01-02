@@ -38,7 +38,7 @@ void TestBasicLoad() {
   CHA* path = WriteTempEnv(
     "# comment line\n"
     "EMPTY_KEY=\n"
-    "SLAVE_HOST=192.168.50.221\n"
+    "SLAVE_HOST=127.0.0.1\n"
     "SLAVE_PORT=2222\n"
     "SLAVE_USERNAME=astarcale\n"
     "SLAVE_PASSWORD=secret123\n"
@@ -59,7 +59,7 @@ void TestBasicLoad() {
 
   const CHA* host = TEnvGet<8>(table, "SLAVE_HOST");
   _Check("SLAVE_HOST found", host != nullptr);
-  _Check("SLAVE_HOST value", host != nullptr && strcmp(host, "192.168.50.221") == 0);
+  _Check("SLAVE_HOST value", host != nullptr && strcmp(host, "127.0.0.1") == 0);
 
   ISC port = 0;
   st = TEnvGetI<8>(table, "SLAVE_PORT", &port);
