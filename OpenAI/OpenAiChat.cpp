@@ -2,7 +2,7 @@
 // OpenAiChat — command-line demo for the CrabsTK OpenAI client.
 //
 // Usage: OpenAiChat "prompt" [model] [host:port]
-// Defaults: model (inactive), switchyard 127.0.0.1:4000.
+// Defaults: no model; host 127.0.0.1:4000.
 // The API key comes from the OPENAI_API_KEY environment variable.
 //
 // Build (from CrabsTK/):
